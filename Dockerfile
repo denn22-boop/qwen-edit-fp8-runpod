@@ -36,7 +36,7 @@ RUN pip install --no-cache-dir \
     accelerate==1.11.0 \
     torchao==0.15.0 \
     huggingface-hub==0.36.0 \
-    safetensors==0.7.0 \
+    "safetensors>=0.8.0rc0" \
     Pillow==12.0.0 \
     runpod==1.7.13
 
